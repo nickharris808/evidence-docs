@@ -8,7 +8,7 @@ A tool that *measures* observes something and reports a verdict. A tool that *ga
 verdict and acts on it — admits a request, provisions a resource, binds a key, withholds a
 payment, blocks a release.
 
-The line matters because it is where the open-source portfolio ends and a patented,
+The line matters because it is where the open-source portfolio ends and a
 separately-licensed implementation begins. Every method independent in the associated family
 terminates in a physical actuation step, and **no package here performs one**.
 

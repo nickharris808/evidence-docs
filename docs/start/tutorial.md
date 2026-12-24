@@ -139,7 +139,7 @@ decoding:
 ```
 
 ```console
-$ pip install preregister
+$ pip install "preregister @ git+https://github.com/nickharris808/preregister@v0.1.0"
 $ preregister check plan.json
 UNFALSIFIABLE — batch-invariance
   rule            argmax_flips > 0
